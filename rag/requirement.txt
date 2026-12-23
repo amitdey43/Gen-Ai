@@ -1,0 +1,40 @@
+
+# Core LangChain
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# LLM provider integrations
+langchain-openai
+langchain-groq
+langchain-google-genai
+langchain-mistralai
+langchain-openrouter
+langchain-huggingface
+langchain-text-splitters
+
+# Vector database
+langchain-chroma
+chromadb
+
+# Document loaders
+pypdf
+docx2txt
+beautifulsoup4
+
+# Embeddings
+sentence-transformers
+
+# Environment variables
+python-dotenv
+
+# Jupyter
+jupyter
+ipykernel
+
+# Useful utilities
+numpy
+pandas
+
+
